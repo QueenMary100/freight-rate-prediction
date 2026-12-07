@@ -4,7 +4,7 @@ Predicts the posted rate of a freight load.
 
 ## Run
 
-1. Put these files in `data/`: `train_test.csv`, `validation.csv`, `validation_predictions_template.csv`, `december_chart_inputs.csv`
+1. Put these files in `data/`: `train_test.csv`, `validation.csv`, `validation_predictions_template.csv`, `december_chart_inputs.csv`.\
    `validation.csv` is used only to produce the final predictions.
 2. The provided `score.py` is included next to `train_predict.py`.
 3. Run with Python 3.12 (Python 3.15 has no pandas 2.x packages):
